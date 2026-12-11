@@ -1,0 +1,6 @@
+# NuGet local cache (restored inside the workspace)
+.nuget/
+
+# Build output
+bin/
+obj/
